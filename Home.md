@@ -34,4 +34,15 @@ Neat Projekt were i was able to use the same Pogo Pin adapter pcb for automated 
 
 
 ## Electronic Overcasting
+
+
 ## Micro Soldering
+Enamel coating burns at 400°C, just use the soldering on that Temperature lighters are shitty for that.
+Use UV glue of PCB lacker to hold chips in place.
+![IMG_2004](https://user-images.githubusercontent.com/11893651/225195390-9a912f08-6a18-4d68-9ea5-e65f4acb8f57.jpeg)
+
+
+## Fancy Remote Controles
+![IMG_1876](https://user-images.githubusercontent.com/11893651/225194953-0f36d021-b499-404e-8bd4-45f699102c2f.jpeg)
+
+![IMG_2004](https://user-images.githubusercontent.com/11893651/225195228-f474c9d3-cc8c-4318-82e3-539182dd50f5.jpeg)
