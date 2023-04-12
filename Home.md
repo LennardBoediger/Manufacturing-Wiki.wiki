@@ -42,7 +42,7 @@ I had good experience wit E2 style Pogo Pins<br>
 __________________________________
 
 ## Electronic Overcasting
-
+https://youtu.be/hgcruwxN1sg
 
 ## Micro Soldering
 Enamel coating burns at 400°C, just use the soldering on that Temperature lighters are shitty for that.
