@@ -14,19 +14,19 @@ CNC Flashing Projekt Notes:
 * MDF is a good material to hold down PCB's. It won't build up static Electricety and when cotated with oudoor paint humideity swelling is not to bad.
 * Always us a jig to hold the pins at the same hight during soldering and use tweesers to push them back to rediuce the positon diviation created by oversized holes.
 
+<img width="600" alt="Pogo-Flasher" src="https://user-images.githubusercontent.com/11893651/225191250-fd6f4107-afd1-460c-abed-460f0ef2209c.jpeg">
+<img width="600" alt="pogo-closeup" src="https://user-images.githubusercontent.com/11893651/225193098-3face10b-80ca-4b5d-ac0c-f31ab7d12732.jpeg">
 
-![IMG_1741](https://user-images.githubusercontent.com/11893651/225193098-3face10b-80ca-4b5d-ac0c-f31ab7d12732.jpeg)
-
-<img width="1183" alt="Screenshot 2023-03-15 at 03 58 07" src="https://user-images.githubusercontent.com/11893651/225193904-477bd601-22f9-47d7-b85a-f97063b15ffb.png">
+<img width="600" alt="pogo-panel" src="https://user-images.githubusercontent.com/11893651/225193904-477bd601-22f9-47d7-b85a-f97063b15ffb.png">
 
 
 
-![IMG_1066](https://user-images.githubusercontent.com/11893651/225191250-fd6f4107-afd1-460c-abed-460f0ef2209c.jpeg)
 DEV Clamp Projekt Notes:
 * The PCB of the product should have feature two small holes for alignment pins so that the tolerances of the clamp would not have need to be this percise.
 * Wobble in the hinge of the development clamp can be reduced by adding a vertical wall to the lower part.
-![IMG_2613](https://user-images.githubusercontent.com/11893651/226744482-8359f332-c2f6-409c-b7f4-4fe418b7dfb7.jpeg)
-![IMG_2615](https://user-images.githubusercontent.com/11893651/226744493-ad806582-1f1c-4849-a941-c47026156da3.jpeg)
+<img width="600" alt="pogo-clamp-1" src="https://user-images.githubusercontent.com/11893651/226744482-8359f332-c2f6-409c-b7f4-4fe418b7dfb7.jpeg">
+<img width="600" alt="pogo-clamp-2" src="https://user-images.githubusercontent.com/11893651/226744493-ad806582-1f1c-4849-a941-c47026156da3.jpeg">
+
 
 _________________
 <img align="left" width="104" alt="Screenshot 2023-03-15 at 03 19 23" src="https://user-images.githubusercontent.com/11893651/225188569-27dd629c-b69f-4b31-a822-7a64a1dfc018.png">
@@ -42,7 +42,8 @@ I had good experience wit E2 style Pogo Pins<br>
 __________________________________
 
 ## Electronic Overcasting
-https://youtu.be/hgcruwxN1sg
+Using epoxy "overcasting" as an alternative to electronic overmolding for small batch productions.
+[![Watch the video](https://user-images.githubusercontent.com/11893651/231450295-49854f1f-7f6d-42c7-b7f2-0ce6b7a3e590.png)](https://youtu.be/hgcruwxN1sg)
 
 ## Micro Soldering
 Enamel coating burns at 400°C, just use the soldering on that Temperature lighters are shitty for that.
